@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Built on rbx-core 0.5.2 (was 0.3.0), like the other rbx-forge tools. Nothing changes in what
+  rbx-open does: the rbx-core fixes since 0.3.0 concern the `.ROBLOSECURITY` cookie, which
+  rbx-open never sends.
+
 ## [0.3.1] - 2026-12-07
 
 ### Security
