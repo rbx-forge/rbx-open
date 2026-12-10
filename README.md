@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Development has moved to [rbx-forge/kaji](https://github.com/rbx-forge/kaji/tree/main/tools/rbx-open).** This repository is archived. Its releases and documentation stay online, so existing installs and links keep working; new releases are published from kaji.
+
 # rbx-open
 
 Open a Roblox place in Studio, or join it in the client, from the command line: by its name in `rbxplace.toml`, by id, from a file on disk, or as a new place from a template.
